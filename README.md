@@ -1,4 +1,4 @@
-# IS-4487-FALL25
+# Multi-variable MSFT Stock Price Prediction
 
 Report of Multi-variable prediction of MSFT stock price prediction.
 Compared between 3 models -- Logistic Regression, Gradient Boosting Machines(XGBoost), Neural Networks (a Multi-Layer Perceptron for classification).
